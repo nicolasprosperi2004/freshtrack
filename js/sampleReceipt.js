@@ -1,0 +1,43 @@
+/*
+ * A deliberately messy sample receipt (like real OCR output) so you can
+ * test the parser without taking a photo. Tap "Test with Sample Receipt".
+ */
+window.FreshTrackSample = [
+  "WALMART",
+  "Save money. Live better.",
+  "( 214 ) 555 - 0142",
+  "MANAGER JOHN SMITH",
+  "1234 MAIN ST",
+  "DALLAS TX 75201",
+  "ST# 0412 OP# 009012 TE# 12 TR# 04471",
+  "GV 2% MLK GAL      007874235186 F   3.48 N",
+  "BANANAS            000000004011 F   1.24 N",
+  "  2.11 LB @ 0.59 /LB",
+  "GV LG EGGS 18CT    007874207263 F   4.12 N",
+  "STRWBRY 1LB        003338320027 F   2.97 N",
+  "ORG BABY SPINACH   068113100023 F   3.98 N",
+  "GRD BF 80/20 1LB   022655700000 F   5.47 N",
+  "CHKN BRST BNLS     020583100000 F   9.84 N",
+  "KRAFT SHRD CHED    002100061223 F   2.68 N",
+  "CHOBANI GRK YGRT   081829001023 F   1.29 N",
+  "ROMA TOMATOES      000000004087 F   1.06 N",
+  "AVOCADO HASS       000000004046 F   0.78 N",
+  "WHT BRD 20OZ       007225003712 F   1.38 N",
+  "GV PNUT BTR 40OZ   007874214220 F   3.97 N",
+  "SPAGHETTI 16OZ     007874201250 F   1.12 N",
+  "DIGIORNO PZA       007192111111 F   6.98 N",
+  "BLUE BELL IC       007406900000 F   5.98 N",
+  "TROPICANA OJ 52OZ  004850000193 F   3.98 N",
+  "BOUNTY PAPER TOWEL 003700074794     12.97 X",
+  "TIDE PODS 42CT     003700087009     13.97 X",
+  "PLASTIC BAG FEE                      0.10 X",
+  "SUBTOTAL                            87.98",
+  "TAX 1   8.250 %                      2.24",
+  "TOTAL                               90.22",
+  "VISA TEND                           90.22",
+  "CHANGE DUE                           0.00",
+  "# ITEMS SOLD 23",
+  "TC# 1234 5678 9012 3456 7890",
+  "12/11/26   14:15:32",
+  "THANK YOU FOR SHOPPING WITH US"
+].join("\n");

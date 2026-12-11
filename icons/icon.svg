@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FreshTrack">
+  <rect width="512" height="512" rx="112" fill="#1f4d36"/>
+  <!-- receipt -->
+  <path d="M150 96h212v318l-35-22-35 22-36-22-35 22-36-22-35 22z" fill="#f6f4ec"/>
+  <rect x="190" y="150" width="132" height="18" rx="9" fill="#c9c3ad"/>
+  <rect x="190" y="194" width="100" height="18" rx="9" fill="#c9c3ad"/>
+  <!-- leaf -->
+  <path d="M256 372c-62 0-96-44-90-112 70-6 122 24 122 88 0 9-1 17-4 24h-28z" fill="#2f8a55"/>
+  <path d="M190 282c34 18 58 44 72 86" stroke="#f6f4ec" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M300 372c-4-42 18-80 62-96 14 46-6 84-40 96z" fill="#6cc38f"/>
+</svg>
